@@ -1,7 +1,7 @@
 Code Pointers:
 - These processes run together with WebService when spawn: https://github.com/giongto35/cloud-morph/blob/master/winvm/supervisord.conf
 
-   **[program:Xvfb] command=/usr/bin/Xvfb :99 ** Create Virtual Video Buffer at port :99  
+   **[program:Xvfb] command=/usr/bin/Xvfb :99**: Create Virtual Video Buffer at port :99  
    **[program:pulseaudio] command=pulseaudio**: Create Virtual Audio (pulse). Don't need to bind to any port, app still can output audio to it.  
    **[program:syncinput] command=wine syncinput.exe** : Script to listen from Web Message to simulate Windows OS Event  
    **[program:wineapp] command=wine %(ENV_appfile)s environment=DISPLAY=:99**  : Run Wine app and attach virtual DISPLAY :99 to it  
